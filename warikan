@@ -3,17 +3,16 @@
 # SPDX-License-Identifier: BSD-3-Clause
 import sys
 
-
 def main():
-    if len(sys.argv) != 3:
-        print("使い方: warikan 金額 人数", file=sys.stderr)
+    if len(sys.argv) != 2:
+        print("使い方: warikan 人数", file=sys.stderr)
         return 1
 
     try:
-        amount = int(sys.argv[1])
-        people = int(sys.argv[2])
+        amount = int(sys.stdin.read())
+        people = int(sys.argv[1])
     except ValueError:
-        print("金額と人数は整数で指定してください", file=sys.stderr)
+        print("金額は標準入力、人数は整数で指定してください", file=sys.stderr)
         return 1
 
     if amount < 0:
@@ -29,7 +28,6 @@ def main():
     print(per_person)
     print(remainder)
     return 0
-
 
 if __name__ == "__main__":
     sys.exit(main())
