@@ -5,8 +5,8 @@
 ### 使い方
 
 ```bash
-chmod +x warikan
-echo 金額 | ./warikan 人数
+$ chmod +x warikan
+$ echo 金額 | ./warikan 人数
 ```
 金額には割る金額、人数は分ける人数です
 ### 実行例
@@ -22,7 +22,7 @@ $ echo 3980 | ./warikan 3
 ### テスト
 
 ```bash
-bash test.bash
+$ bash test.bash
 ```
 ### ライセンス
 © 2026 Akito Hanawa
