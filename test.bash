@@ -22,15 +22,20 @@ out=$(echo | ./plus)              #なにも入力しない
 [ "$?" = 1 ]      || ng "$LINENO" #これも異常終了する
 [ "${out}" = "" ] || ng "$LINENO"
 
-[ "${res}" = 0 ] && echo OK
-exit $res
+if [ "${res}" = 0 ]; then
+    echo OK
+else
+    echo "テスト失敗"
+fi
+
 
 
 # WARIKAN TEST #
-out=$(./warikan 3980 3)
+out=$(echo 3980 | ./warikan 3)
 [ "$?" = 0 ] || ng "$LINENO"
 [ "${out}" = "$(printf '1326\n2')" ] || ng "$LINENO"
 
-out=$(./warikan 1000 0 2>/dev/null)
+out=$(echo 1000 | ./warikan 0 2>/dev/null)
 [ "$?" = 1 ] || ng "$LINENO"
 [ "${out}" = "" ] || ng "$LINENO"
+exit $res
