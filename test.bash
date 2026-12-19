@@ -1,4 +1,4 @@
-!/bin/bash
+#!/bin/bash
 # SPDX-FileCopyrightText: 2026 Akito Hanawa
 # SPDX-License-Identifier: BSD-3-Clause
 
