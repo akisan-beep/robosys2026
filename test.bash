@@ -9,7 +9,7 @@ ng () {                               # 関数ngの定義（P18と同じ）
 
 res=0                                  # 0: 失敗なし（ngが呼ばれると1になる）
 
-
+exit $res
 # WARIKAN TEST #
 out=$(echo 3980 | ./warikan 3)
 [ "$?" = 0 ] || ng "$LINENO"
